@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'ulvjunmg.cc',
+	'dunrbwcz.cc',
 ];
                                                                                                                   
 var JumpPage="https://91nt.com";
