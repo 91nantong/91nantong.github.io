@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'imhynbly.cc',
+	'tsiewgvf.cc',
 ];
                                                                                                                   
 var JumpPage="https://91nt.com";
